@@ -89,6 +89,10 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=ORQVHBAK
 
+[GeneratedDocument1]
+DocumentPath=Project Outputs for Supply_modulev3.0\ConverterModules.NET
+DItemRevisionGUID=
+
 [Configuration1]
 Name=Default Configuration
 ParameterCount=0
@@ -104,8 +108,8 @@ Name=Netlist Outputs
 Description=
 TargetPrinter=Microsoft Print to PDF
 PrinterOptions=Record=PrinterOptions|Copies=1|Duplex=1|TrueTypeOptions=3|Collate=1|PrintJobKind=1|PrintWhat=1
-OutputType1=PCADNetlist
-OutputName1=PCAD Netlist
+OutputType1=VHDL
+OutputName1=VHDL File
 OutputDocumentPath1=
 OutputVariantName1=
 OutputDefault1=0
@@ -114,8 +118,8 @@ OutputName2=Verilog File
 OutputDocumentPath2=
 OutputVariantName2=
 OutputDefault2=0
-OutputType3=VHDL
-OutputName3=VHDL File
+OutputType3=PCADNetlist
+OutputName3=PCAD Netlist
 OutputDocumentPath3=
 OutputVariantName3=
 OutputDefault3=0
