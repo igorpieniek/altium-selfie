@@ -56,6 +56,23 @@ GenerateClassCluster=0
 DocumentUniqueId=SPQDAHAH
 
 [Document2]
+DocumentPath=ConverterModules.SchDoc
+AnnotationEnabled=1
+AnnotateStartValue=1
+AnnotationIndexControlEnabled=0
+AnnotateSuffix=
+AnnotateScope=All
+AnnotateOrder=-1
+DoLibraryUpdate=1
+DoDatabaseUpdate=1
+ClassGenCCAutoEnabled=1
+ClassGenCCAutoRoomEnabled=1
+ClassGenNCAutoScope=None
+DItemRevisionGUID=
+GenerateClassCluster=0
+DocumentUniqueId=
+
+[Document3]
 DocumentPath=Supply_modulev3.0.PcbDoc
 AnnotationEnabled=1
 AnnotateStartValue=1
@@ -70,27 +87,10 @@ ClassGenCCAutoRoomEnabled=1
 ClassGenNCAutoScope=None
 DItemRevisionGUID=
 GenerateClassCluster=0
-DocumentUniqueId=LOBCFCKC
-
-[Document3]
-DocumentPath=ConverterModules.SchDoc
-AnnotationEnabled=1
-AnnotateStartValue=1
-AnnotationIndexControlEnabled=1
-AnnotateSuffix=
-AnnotateScope=All
-AnnotateOrder=0
-DoLibraryUpdate=1
-DoDatabaseUpdate=1
-ClassGenCCAutoEnabled=1
-ClassGenCCAutoRoomEnabled=1
-ClassGenNCAutoScope=None
-DItemRevisionGUID=
-GenerateClassCluster=0
-DocumentUniqueId=ORQVHBAK
+DocumentUniqueId=
 
 [GeneratedDocument1]
-DocumentPath=Project Outputs for Supply_modulev3.0\ConverterModules.NET
+DocumentPath=Supply_modulev3.0 09.09.2021 19-04-38.WAS
 DItemRevisionGUID=
 
 [Configuration1]
@@ -1020,7 +1020,7 @@ ComponentLibIdentifierKind19=Library Name And Type
 ComponentLibraryIdentifier19=Hall_LIB.IntLib
 ComponentDesignItemID19=Hall Sensor
 ComponentSymbolReference19=Hall Sensor
-ComponentUpdate19=0
+ComponentUpdate19=1
 ComponentIsDeviceSheet19=0
 ComponentLibIdentifierKind20=Library Name And Type
 ComponentLibraryIdentifier20=Jumpers_LIB.IntLib
